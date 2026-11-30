@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="428" viewBox="0 0 1200 428" role="img" aria-labelledby="t d" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
 <title id="t">Public projects status</title>
-<desc id="d">Public repositories only, snapshot 2026-11-29. maptaste: check success · 2026-11-10; dashtaste: CI success · 2026-11-10; ledring: CI success · 2026-11-10; lakeboard-converter: CI success · 2026-11-10; dev-work-grok-bot-skill: CI success · 2026-11-10, rule strings 42/42 (file check); ledring.dev: CI no data</desc>
+<desc id="d">Public repositories only, snapshot 2026-11-30. maptaste: check success · 2026-11-30, corpus 10/10 slop · 6/6 tastes; dashtaste: CI success · 2026-11-30, corpus 10/10 slop · --fix 73→99; ledring: CI success · 2026-11-30; lakeboard-converter: CI success · 2026-11-30; dev-work-grok-bot-skill: CI success · 2026-11-30, rule strings 42/42 (file check); ledring.dev: CI success · 2026-11-30</desc>
 <style>.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <rect class="bg" width="1200" height="428" fill="#ffffff"/>
 <g data-repo="maptaste" data-ci="success" transform="translate(0 16)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="22" cy="26" r="6" fill="#1a7f37" class="pulse"/>
 <text x="40" y="31" fill="#1f2328" font-size="16" font-weight="600">maptaste</text>
 <text x="22" y="54" fill="#59636e" font-size="12.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">npx maptaste check style.json --taste ink-paper</text>
-<text x="22" y="78" fill="#1a7f37" font-size="12.5">check success · 2026-11-10</text></g>
+<text x="22" y="78" fill="#1a7f37" font-size="12.5">check success · 2026-11-30</text><text x="22" y="96" fill="#1f2328" font-size="12.5">corpus 10/10 slop · 6/6 tastes</text></g>
 <g data-repo="dashtaste" data-ci="success" transform="translate(612 16)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="22" cy="26" r="6" fill="#1a7f37" class="pulse"/>
 <text x="40" y="31" fill="#1f2328" font-size="16" font-weight="600">dashtaste</text>
 <text x="22" y="54" fill="#59636e" font-size="12.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">npx dashtaste check dashboard.json --taste saas-dense</text>
-<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-10</text></g>
+<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-30</text><text x="22" y="96" fill="#1f2328" font-size="12.5">corpus 10/10 slop · --fix 73→99</text></g>
 <g data-repo="ledring" data-ci="success" transform="translate(0 144)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="22" cy="26" r="6" fill="#1a7f37" class="pulse"/>
 <text x="40" y="31" fill="#1f2328" font-size="16" font-weight="600">ledring</text>
 <text x="22" y="54" fill="#59636e" font-size="12.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">play.ledring.dev/play/ · npm i -g ledring@beta</text>
-<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-10</text></g>
+<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-30</text></g>
 <g data-repo="lakeboard-converter" data-ci="success" transform="translate(612 144)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="22" cy="26" r="6" fill="#1a7f37" class="pulse"/>
 <text x="40" y="31" fill="#1f2328" font-size="16" font-weight="600">lakeboard-converter</text>
 <text x="22" y="54" fill="#59636e" font-size="12.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">convert.ledring.dev · npx -y lakeboard-converter mcp</text>
-<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-10</text></g>
+<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-30</text></g>
 <g data-repo="dev-work-grok-bot-skill" data-ci="success" transform="translate(0 272)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="22" cy="26" r="6" fill="#1a7f37" class="pulse"/>
 <text x="40" y="31" fill="#1f2328" font-size="16" font-weight="600">dev-work-grok-bot-skill</text>
 <text x="22" y="54" fill="#59636e" font-size="12.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">skills/dev-work-bot-setup/SKILL.md · skill-eval</text>
-<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-10</text><text x="22" y="96" fill="#1f2328" font-size="12.5">rule strings 42/42 (file check)</text></g>
-<g data-repo="ledring.dev" data-ci="unknown" transform="translate(612 272)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<circle cx="22" cy="26" r="6" fill="#59636e"/>
+<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-30</text><text x="22" y="96" fill="#1f2328" font-size="12.5">rule strings 42/42 (file check)</text></g>
+<g data-repo="ledring.dev" data-ci="success" transform="translate(612 272)"><rect x="0" y="0" width="588" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="22" cy="26" r="6" fill="#1a7f37" class="pulse"/>
 <text x="40" y="31" fill="#1f2328" font-size="16" font-weight="600">ledring.dev</text>
 <text x="22" y="54" fill="#59636e" font-size="12.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">https://ledring.dev</text>
-<text x="22" y="78" fill="#59636e" font-size="12.5">CI no data</text></g>
-<text x="1200" y="418" text-anchor="end" fill="#6e7781" font-size="11" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">live data · GitHub Actions + committed evals · updated 2026-11-29</text>
+<text x="22" y="78" fill="#1a7f37" font-size="12.5">CI success · 2026-11-30</text></g>
+<text x="1200" y="418" text-anchor="end" fill="#6e7781" font-size="11" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">live data · GitHub Actions + committed evals · updated 2026-11-30</text>
 </svg>
