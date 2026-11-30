@@ -5,8 +5,10 @@ import { svg, esc } from "./svg.mjs";
 
 export const SYSTEM = {
   nodes: [
-    { repo: "maptaste", what: "Stop agents shipping rainbow MapLibre choropleths.", entry: "npx maptaste check style.json --taste ink-paper" },
-    { repo: "dashtaste", what: "Stop agents shipping rainbow ECharts dashboards.", entry: "npx dashtaste check dashboard.json --taste saas-dense" },
+    { repo: "maptaste", what: "Stop agents shipping rainbow MapLibre choropleths.", entry: "npx maptaste check style.json --taste ink-paper",
+      eval: { file: "evals/results-corpus.json", fmt: (j) => `corpus ${j.slopCaught}/${j.slopTotal} slop · ${j.tastesPassed}/${j.tastesTotal} tastes` } },
+    { repo: "dashtaste", what: "Stop agents shipping rainbow ECharts dashboards.", entry: "npx dashtaste check dashboard.json --taste saas-dense",
+      eval: { file: "evals/results-corpus.json", fmt: (j) => `corpus ${j.slopCaught}/${j.slopTotal} slop · --fix ${Math.round(j.meanBeforeScore)}→${Math.round(j.meanAfterScore)}` } },
     { repo: "ledring", what: "Review AI builders like a game: watch the branch tree, catch instruction drift.", entry: "play.ledring.dev/play/ · npm i -g ledring@beta" },
     { repo: "lakeboard-converter", what: "Mind maps your agents can actually read — 9 formats → Markdown.", entry: "convert.ledring.dev · npx -y lakeboard-converter mcp" },
     { repo: "dev-work-grok-bot-skill", what: "Turn a Grok Bot into a safe work assistant for your product.", entry: "skills/dev-work-bot-setup/SKILL.md · skill-eval",

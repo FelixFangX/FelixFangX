@@ -1,42 +1,50 @@
 {
-  "updated": "2026-11-29T07:07:51.481Z",
+  "updated": "2026-11-30T07:49:02.290Z",
   "repos": {
     "maptaste": {
       "ci": {
         "name": "check",
         "conclusion": "success",
-        "at": "2026-11-10T17:11:06Z"
-      }
+        "at": "2026-11-30T07:48:41Z"
+      },
+      "eval": "corpus 10/10 slop · 6/6 tastes"
     },
     "dashtaste": {
       "ci": {
         "name": "CI",
         "conclusion": "success",
-        "at": "2026-11-10T17:02:27Z"
-      }
+        "at": "2026-11-30T07:48:53Z"
+      },
+      "eval": "corpus 10/10 slop · --fix 73→99"
     },
     "ledring": {
       "ci": {
         "name": "CI",
         "conclusion": "success",
-        "at": "2026-11-10T17:04:23Z"
+        "at": "2026-11-30T07:36:11Z"
       }
     },
     "lakeboard-converter": {
       "ci": {
         "name": "CI",
         "conclusion": "success",
-        "at": "2026-11-10T17:10:24Z"
+        "at": "2026-11-30T07:34:55Z"
       }
     },
     "dev-work-grok-bot-skill": {
       "ci": {
         "name": "CI",
         "conclusion": "success",
-        "at": "2026-11-10T17:02:17Z"
+        "at": "2026-11-30T02:48:07Z"
       },
       "eval": "rule strings 42/42 (file check)"
     },
-    "ledring.dev": {}
+    "ledring.dev": {
+      "ci": {
+        "name": "CI",
+        "conclusion": "success",
+        "at": "2026-11-30T07:34:15Z"
+      }
+    }
   }
 }
