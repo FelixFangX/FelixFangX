@@ -15,6 +15,8 @@ My agents run the ops. I keep the judgment.
 
 [ledring.dev](https://ledring.dev) · [Notes](https://ledring.dev/notes/) · [X @ColeFangX](https://x.com/ColeFangX)
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=FelixFangX&theme=0)](https://git-wrapped.com/profiles/FelixFangX)
+
 ## Products
 
 **[maptaste](https://maptaste.ledring.dev)** — Stop agents shipping rainbow MapLibre choropleths. Six named cartographic tastes, live WebGL studio, CLI, MCP, and Agent Skills. ([repo](https://github.com/FelixFangX/maptaste))
