@@ -7,43 +7,42 @@
 </picture>
 </a>
 
-<sub>The banner scene rotates daily across focus, recovery, and fun. Scene art is animated and honors <code>prefers-reduced-motion</code>. The daily Action rewrites <code>assets/hero-light.svg</code> and <code>assets/hero-dark.svg</code>.</sub>
-
 My agents run the ops. I keep the judgment.
 
 > Fast software, careful UI, open source, and an iced americano.
 
 [ledring.dev](https://ledring.dev) · [Notes](https://ledring.dev/notes/) · [X @ColeFangX](https://x.com/ColeFangX)
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=FelixFangX&theme=0)](https://git-wrapped.com/profiles/FelixFangX)
+<p><br>
+<a href="https://git-wrapped.com/profiles/FelixFangX"><img alt="My 2026 GitHub Wrapped" src="https://git-wrapped.com/api/github/wrapped-card?username=FelixFangX&theme=0" width="480"></a>
+<br></p>
 
 ## Products
 
-**[maptaste](https://maptaste.ledring.dev)** — Stop agents shipping rainbow MapLibre choropleths. Six named cartographic tastes, live WebGL studio, CLI, MCP, and Agent Skills. ([repo](https://github.com/FelixFangX/maptaste))
+[**maptaste**](https://maptaste.ledring.dev) · [repo](https://github.com/FelixFangX/maptaste)<br>Stop agents shipping rainbow MapLibre choropleths.
 
-```sh
-npx maptaste check style.json --taste ink-paper
-```
+[**dashtaste**](https://dashtaste.ledring.dev) · [repo](https://github.com/FelixFangX/dashtaste)<br>Stop agents shipping rainbow ECharts dashboards.
 
-**[dashtaste](https://dashtaste.ledring.dev)** — Stop agents shipping rainbow ECharts dashboards. 38 rules, six named tastes (global & CN), CLI, MCP, and Agent Skills. ([repo](https://github.com/FelixFangX/dashtaste))
+[**LEDRING / Play**](https://play.ledring.dev/play/) · [repo](https://github.com/FelixFangX/ledring)<br>Review AI builders like a game: watch the branch tree, catch instruction drift, and detect Red Wall workarounds.
 
-```sh
-npx dashtaste check dashboard.json --taste saas-dense
-```
+[**lakeboard-converter**](https://convert.ledring.dev) · [repo](https://github.com/FelixFangX/lakeboard-converter)<br>Mind maps your agents can actually read, in Markdown.
 
-**[LEDRING / Play](https://play.ledring.dev/play/)** — Review AI builders like a game: watch the branch tree, catch instruction drift, and detect Red Wall workarounds (`npm install -g ledring@beta` for the trace CLI). ([repo](https://github.com/FelixFangX/ledring))
+<details>
+<summary>One command each</summary>
 
-**[lakeboard-converter](https://convert.ledring.dev)** — Mind maps your agents can actually read: 9 formats (Lakeboard, XMind, OPML, FreeMind, MindManager…) → Markdown, local-first in the browser or via MCP. ([repo](https://github.com/FelixFangX/lakeboard-converter))
+**maptaste** — `npx maptaste check style.json --taste ink-paper`
 
-```sh
-npx -y lakeboard-converter mcp
-```
+**dashtaste** — `npx dashtaste check dashboard.json --taste saas-dense`
 
-<sub>Upstream open-source fixes merged in <a href="https://github.com/nuxt/nuxt">nuxt/nuxt</a>, <a href="https://github.com/nitrojs/nitro">nitrojs/nitro</a>, and <a href="https://github.com/ueberdosis/tiptap">ueberdosis/tiptap</a>.</sub>
+**ledring** — `npm install -g ledring@beta`
+
+**lakeboard-converter** — `npx -y lakeboard-converter mcp`
+
+</details>
+
+<sub>Fixes merged in <a href="https://github.com/nuxt/nuxt">nuxt/nuxt</a>, <a href="https://github.com/nitrojs/nitro">nitrojs/nitro</a>, and <a href="https://github.com/ueberdosis/tiptap">ueberdosis/tiptap</a>.</sub>
 
 ## Public repos
-
-<sub>Rewritten daily from the public GitHub API in the order listed in <code>src/system.mjs</code>. Dates are the latest commit on each repo's default branch.</sub>
 
 <!-- projects:start -->
 | repo | description | latest commit (UTC) |
@@ -59,7 +58,11 @@ npx -y lakeboard-converter mcp
 <details>
 <summary>How the work is split &amp; live status</summary>
 
-The Action draws these from public GitHub Actions runs and committed eval files. Missing data renders as "no data". Agents can read [`llms.txt`](./llms.txt) or [`status.json`](./status.json).
+The banner scene rotates daily across focus, recovery, and fun. Scene art is animated and honors `prefers-reduced-motion`. The daily Action rewrites `assets/hero-light.svg` and `assets/hero-dark.svg`.
+
+The public repos table is rewritten daily from the public GitHub API, in the order listed in `src/system.mjs`. Dates are the latest commit on each repo's default branch.
+
+The diagrams below are drawn from public GitHub Actions runs and committed eval files. Missing data renders as "no data". Agents can read [`llms.txt`](./llms.txt) or [`status.json`](./status.json).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/layers-dark.svg">
