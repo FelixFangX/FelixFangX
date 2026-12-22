@@ -11,10 +11,12 @@ My agents run the ops. I keep the judgment.
 
 > Fast software, careful UI, open source, and an iced americano.
 
-[ledring.dev](https://ledring.dev) · [Notes](https://ledring.dev/notes/) · [X @ColeFangX](https://x.com/ColeFangX)
+I’m a full-stack product engineer. I built image editing tools for TapNow’s AI canvas and worked on live transcription for Notta’s web app and Chrome extension.
+
+[ledring.dev](https://ledring.dev) · [Notes](https://ledring.dev/notes/) · [LinkedIn](https://www.linkedin.com/in/felix-fang-shenzhen/) · [Bonjour](https://bonjour.bio/vop7hh) · [X @ColeFangX](https://x.com/ColeFangX)
 
 <p><br>
-<a href="https://git-wrapped.com/profiles/FelixFangX"><img alt="My 2026 GitHub Wrapped" src="https://git-wrapped.com/api/github/wrapped-card?username=FelixFangX&theme=0" width="480"></a>
+<a href="https://git-wrapped.com/profiles/FelixFangX"><img alt="My 2026 GitHub Wrapped" src="https://git-wrapped.com/api/github/wrapped-card?username=FelixFangX&theme=0&v=2" width="480"></a>
 <br></p>
 
 ## Products
@@ -41,6 +43,23 @@ My agents run the ops. I keep the judgment.
 </details>
 
 <sub>Fixes merged in <a href="https://github.com/nuxt/nuxt">nuxt/nuxt</a>, <a href="https://github.com/nitrojs/nitro">nitrojs/nitro</a>, and <a href="https://github.com/ueberdosis/tiptap">ueberdosis/tiptap</a>.</sub>
+
+## Credentials
+
+**Analytics & measurement** · Certifications
+
+[![Google Analytics certification](./assets/credentials/analytics.svg)](https://skillshop.credential.net/95615aa6-7d9f-494e-9694-1eefcc83b534)
+[![Google Ads Measurement certification](./assets/credentials/measurement.svg)](https://skillshop.credential.net/1bec3743-14b7-44df-900a-97f5c0ff7cbc)
+[![Amazon Marketing Cloud certification](./assets/credentials/amc.svg)](https://advertising.amazon.com/academy/certificates/e14eb7e5-3ac4-4aff-b928-7e2f84811ea4)
+
+**Search & inbound** · Certifications
+
+[![Google Ads Search certification](./assets/credentials/search.svg)](https://skillshop.credential.net/46899e1e-e76e-43c7-9499-81966d822054)
+[![HubSpot Inbound certification](./assets/credentials/inbound.svg)](https://app-na2.hubspot.com/academy/achievements/q46m0w38/en/1/felix-fang/inbound)
+
+**Cloud architecture** · Microsoft Learn path
+
+[![Azure Well-Architected Framework learning path](./assets/credentials/azure.svg)](https://learn.microsoft.com/users/felixfang-1975/achievements)
 
 ## Public repos
 
