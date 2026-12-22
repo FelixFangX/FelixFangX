@@ -46,20 +46,14 @@ I’m a full-stack product engineer. I built image editing tools for TapNow’s 
 
 ## Credentials
 
-**Analytics & measurement** · Certifications
-
-[![Google Analytics certification](./assets/credentials/analytics.svg)](https://skillshop.credential.net/95615aa6-7d9f-494e-9694-1eefcc83b534)
-[![Google Ads Measurement certification](./assets/credentials/measurement.svg)](https://skillshop.credential.net/1bec3743-14b7-44df-900a-97f5c0ff7cbc)
-[![Amazon Marketing Cloud certification](./assets/credentials/amc.svg)](https://advertising.amazon.com/academy/certificates/e14eb7e5-3ac4-4aff-b928-7e2f84811ea4)
-
-**Search & inbound** · Certifications
-
-[![Google Ads Search certification](./assets/credentials/search.svg)](https://skillshop.credential.net/46899e1e-e76e-43c7-9499-81966d822054)
-[![HubSpot Inbound certification](./assets/credentials/inbound.svg)](https://app-na2.hubspot.com/academy/achievements/q46m0w38/en/1/felix-fang/inbound)
-
-**Cloud architecture** · Microsoft Learn path
-
-[![Azure Well-Architected Framework learning path](./assets/credentials/azure.svg)](https://learn.microsoft.com/users/felixfang-1975/achievements)
+<p>
+<a href="https://skillshop.credential.net/95615aa6-7d9f-494e-9694-1eefcc83b534"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/analytics-dark.svg"><img alt="Google Analytics certification" src="./assets/credentials/analytics-light.svg"></picture></a>
+<a href="https://skillshop.credential.net/1bec3743-14b7-44df-900a-97f5c0ff7cbc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/measurement-dark.svg"><img alt="Google Ads Measurement certification" src="./assets/credentials/measurement-light.svg"></picture></a>
+<a href="https://advertising.amazon.com/academy/certificates/e14eb7e5-3ac4-4aff-b928-7e2f84811ea4"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/amc-dark.svg"><img alt="Amazon Marketing Cloud certification" src="./assets/credentials/amc-light.svg"></picture></a>
+<a href="https://skillshop.credential.net/46899e1e-e76e-43c7-9499-81966d822054"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/search-dark.svg"><img alt="Google Ads Search certification" src="./assets/credentials/search-light.svg"></picture></a>
+<a href="https://app-na2.hubspot.com/academy/achievements/q46m0w38/en/1/felix-fang/inbound"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/inbound-dark.svg"><img alt="HubSpot Inbound certification" src="./assets/credentials/inbound-light.svg"></picture></a>
+<a href="https://learn.microsoft.com/users/felixfang-1975/achievements"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/azure-dark.svg"><img alt="Azure Well-Architected Framework learning path" src="./assets/credentials/azure-light.svg"></picture></a>
+</p>
 
 ## Public repos
 
