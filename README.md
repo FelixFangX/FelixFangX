@@ -52,7 +52,6 @@ I’m a full-stack product engineer. I built image editing tools for TapNow’s 
 <a href="https://advertising.amazon.com/academy/certificates/e14eb7e5-3ac4-4aff-b928-7e2f84811ea4"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/amc-dark.svg"><img alt="Amazon Marketing Cloud certification" src="./assets/credentials/amc-light.svg"></picture></a>
 <a href="https://skillshop.credential.net/46899e1e-e76e-43c7-9499-81966d822054"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/search-dark.svg"><img alt="Google Ads Search certification" src="./assets/credentials/search-light.svg"></picture></a>
 <a href="https://app-na2.hubspot.com/academy/achievements/q46m0w38/en/1/felix-fang/inbound"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/inbound-dark.svg"><img alt="HubSpot Inbound certification" src="./assets/credentials/inbound-light.svg"></picture></a>
-<a href="https://learn.microsoft.com/users/felixfang-1975/achievements"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/azure-dark.svg"><img alt="Microsoft Azure Well-Architected Framework learning path" src="./assets/credentials/azure-light.svg"></picture></a>
 </p>
 
 ## Public repos
