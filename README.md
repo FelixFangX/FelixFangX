@@ -64,7 +64,7 @@ I’m a full-stack product engineer. I built image editing tools for TapNow’s 
 | [ledring](https://github.com/FelixFangX/ledring) | Review AI builders like a game: watch the branch tree, catch instruction drift. | 2026-12-28 |
 | [lakeboard-converter](https://github.com/FelixFangX/lakeboard-converter) | Universal mind maps your agents can actually read — 9 formats (XMind, OPML, FreeMind, MindManager, Lakeboard…) → Markdown (Web, CLI, MCP). | 2026-11-30 |
 | [dev-work-grok-bot-skill](https://github.com/FelixFangX/dev-work-grok-bot-skill) | Turn a Grok Bot into a safe work assistant for your product. | 2026-11-30 |
-| [ledring.dev](https://github.com/FelixFangX/ledring.dev) | ledring.dev — status lights for AI agents + Play. | 2026-11-30 |
+| [ledring.dev](https://github.com/FelixFangX/ledring.dev) | ledring.dev — status lights for AI agents + Play. | 2026-12-29 |
 <!-- projects:end -->
 
 <details>
